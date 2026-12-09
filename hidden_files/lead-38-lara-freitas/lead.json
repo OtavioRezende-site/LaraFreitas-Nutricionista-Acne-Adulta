@@ -1,0 +1,80 @@
+{
+  "lead": 38,
+  "copy": 8,
+  "data_qualificacao": "2026-12-09",
+  "profissional": {
+    "nome": "Lara Freitas",
+    "arroba": "@larafreitasnutricionista",
+    "instagram": "https://www.instagram.com/larafreitasnutricionista/",
+    "bio": "Nutricionista, São Paulo, Nutrição em Saúde da Mulher e Acne Adulta, Atendimento On-line, Quer a minha ajuda? Vamos conversar",
+    "nicho": "dermatológica/pele — acne adulta (também saúde da mulher e ciclo menstrual)",
+    "seguidores": 15965,
+    "seguindo": 1033,
+    "posts": 822,
+    "cidade": "São Paulo",
+    "atendimento": "on-line (sem endereço de consultório confirmado)",
+    "crn": null,
+    "whatsapp": "+55 24 99232-0938",
+    "whatsapp_numero": "5524992320938",
+    "whatsapp_link": "https://wa.me/5524992320938",
+    "linktree": "https://linktr.ee/larafreitasnutricionista",
+    "youtube": "https://www.youtube.com/@LaraFreitasNutricionista"
+  },
+  "qualificacao": {
+    "rosto_no_conteudo": true,
+    "arroba_de_nutricao": true,
+    "ativa_desde_08_11_2026": true,
+    "posts_recentes": ["2026-12-03", "2026-12-01", "2026-11-25", "2026-11-17", "2026-11-08", "2026-11-04"],
+    "sem_site_proprio": true,
+    "links_da_bio_verificados": {
+      "linktree": "apenas WhatsApp, grupo de WhatsApp (Clube Delas) e YouTube — sem site próprio",
+      "whatsapp": "https://wa.me/5524992320938",
+      "grupo_whatsapp": "https://chat.whatsapp.com/J4R5j4s8YqLIXY4x7hR9Xv",
+      "youtube": "https://www.youtube.com/@LaraFreitasNutricionista"
+    },
+    "seguidores_entre_1mil_e_300mil": true,
+    "sem_dm_anterior": true,
+    "dm_thread": "https://www.instagram.com/direct/t/107842110606628/",
+    "sem_seguidores_em_comum": true,
+    "nota": 3,
+    "evidencia_de_venda": "destaques Resultados, Minha história, Ciclo Menstrual, Acne e Estresse, Desinflame e Indicações; consulta on-line; comunidade Clube Delas no WhatsApp; canal no YouTube",
+    "frequencia_posts": "cerca de 2x por semana no período recente (4 posts de 17/11 a 03/12/2026) — abaixo de 3x/semana; qualificada pela evidência de venda"
+  },
+  "candidata_eliminada": {
+    "nome": "Carolaine de Oliveira",
+    "arroba": "@carolainedoliv",
+    "motivo": "já tem site próprio (Canva: nutricarolainedoliv.my.canva.site/site-carolaine, fora do ar com 404) e postagem esparsa (último post 02/12/2026, anterior 05/11/2026)"
+  },
+  "site": {
+    "repositorio": "https://github.com/OtavioRezende-site/LaraFreitas-Nutricionista-Acne-Adulta",
+    "url": "https://otaviorezende-site.github.io/LaraFreitas-Nutricionista-Acne-Adulta/",
+    "modelo": "OtavioRezende-site/Modelo-LP-Nutricionista",
+    "videos": "desativados (videos.enabled: false, mp4Urls vazias) — as URLs diretas do Pexels retornaram ERR_INVALID_RESPONSE na verificação de 09/12/2026; o hero exibe a imagem de capa",
+    "videos_pexels": {
+      "mobile": "https://www.pexels.com/video/woman-putting-on-skin-care-7597242/",
+      "desktop": "https://www.pexels.com/video/some-fresh-vegetables-27704279/",
+      "url_direta_com_falha": "https://videos.pexels.com/video-files/27704279/27704279-hd_1280_720_25fps.mp4"
+    },
+    "retrato": {
+      "origem": "foto de perfil oficial do Instagram (og:image), 150x150",
+      "url": "https://scontent-gig4-2.cdninstagram.com/v/t51.2885-19/466803337_581234694392862_3903071827414701539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GIna0hsejH0-oRACAONV480lfyo2bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=es3WV1HTETUQ7kNvwEX_9ld&_nc_oc=AdpPPlJy1oao34rx7O69L29lWhbLgKpmpfxNN7NmJWaa2GOTlAShHom3_52mY8uRYAsDSJUbHTVuLvKkTPoO4XQA&_nc_zt=24&_nc_ht=scontent-gig4-2.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbb1rzkEEthRXAVlXjau5-4CpAzyoKEj-Gg76TqL5GwQ&oe=6B1F3E33",
+      "descricao": "Lara sorrindo, cabelo preso, top branco/claro, fundo interno",
+      "pendencia": "a foto está em 150x150; falta gerar a versão em alta resolução mantendo o rosto exatamente igual — o navegador não permite subir arquivos ao GitHub"
+    },
+    "precos": "todos 'Sob consulta'; formatos de plano ilustrativos, a confirmar com a nutricionista",
+    "modalidades": "somente on-line; presencial desativado",
+    "localizacao": "seção desativada — só São Paulo e on-line confirmados, sem endereço"
+  },
+  "duvidas": [
+    "CRN não encontrado na bio nem no Linktree — não inventado",
+    "Preços 'Sob consulta' — valores e formas de pagamento a confirmar no primeiro contato",
+    "Sem endereço de consultório confirmado — apenas São Paulo e atendimento on-line",
+    "Detalhes do Clube Delas (comunidade no WhatsApp) não confirmados — não entraram no FAQ",
+    "Frequência de posts cerca de 2x/semana (não 3x/semana)"
+  ],
+  "dm": {
+    "enviada": false,
+    "motivo": "limite de envio de DMs novas ativo; entra na fila depois de Victor, Luan, Diully, Maria Klopper e Janessandra"
+  },
+  "historico": "O commit 4293c5e (09/12/2026) truncou o site.config.ts para 13 linhas por uma colagem com seleção ativa; o repositório foi excluído e recriado do modelo em 09/12/2026 e a personalização foi refeita apenas com Replace All, em 3 commits."
+}
