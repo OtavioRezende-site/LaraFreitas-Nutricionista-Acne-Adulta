@@ -324,29 +324,29 @@ export const siteConfig: SiteConfig = {
       heading: 'Conheça Marina Duarte',
       lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
       paragraphs: [
-        'O trabalho de Marina Duarte parte do entendimento de que cada pessoa carrega uma rotina única de horários, responsabilidades, treinos e preferências à mesa. O cuidado individualizado começa por escutar esse contexto antes de qualquer prescrição.',
-        'Mais do que seguir listas rígidas, a proposta busca construir uma relação mais tranquila, consciente e sustentável com a comida — unindo atenção clínica às demandas práticas do dia a dia.',
+        'Sou nutricionista em São Paulo e atendo on-line mulheres de todo o Brasil. Meu trabalho é ajudar quem convive com acne adulta a entender o que está por trás da pele — e não apenas tratar o sintoma.',
+        'Falo muito sobre ciclo menstrual, estresse e inflamação porque é ali, nas causas internas, que a acne costuma começar. No Instagram, compartilho o que aprendo na prática, com leveza e sem terrorismo nutricional. Também criei o Clube Delas, uma comunidade no WhatsApp, e um canal no YouTube sobre as causas internas da acne.',
       ],
       pillars: [
         {
-          label: 'Escuta individualizada',
-          description: 'Atenção ao histórico alimentar, rotina de descanso, sinais do corpo e preferências.',
+          label: 'Causa, não sintoma',
+          description: 'Investigação das causas internas da acne: ciclo menstrual, estresse e inflamação.',
         },
         {
-          label: 'Possibilidade prática',
-          description: 'Caminhos pensados para funcionar em casa, no trabalho e na prática esportiva.',
+          label: 'Ciclo menstrual',
+          description: 'A pele muda ao longo do ciclo — entender o seu ciclo ajuda a prever as crises.',
         },
         {
-          label: 'Relação com a comida',
-          description: 'Orientação equilibrada, sem extremismos e com clareza para escolher com autonomia.',
+          label: 'Rotina real',
+          description: 'Planos possíveis de manter, sem dietas restritivas e sem culpa.',
         },
       ],
     },
     portrait: {
-      src: portraitMarinaImg,
-      alt: 'Retrato vertical ilustrativo da personagem demonstrativa Marina Duarte em ambiente claro de consultório.',
-      objectPosition: '50% 18%',
-      caption: 'Imagem ilustrativa da personagem demonstrativa Marina Duarte.',
+      src: 'https://scontent-gig4-2.cdninstagram.com/v/t51.2885-19/466803337_581234694392862_3903071827414701539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GIna0hsejH0-oRACAONV480lfyo2bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=es3WV1HTETUQ7kNvwEX_9ld&_nc_oc=AdpPPlJy1oao34rx7O69L29lWhbLgKpmpfxNN7NmJWaa2GOTlAShHom3_52mY8uRYAsDSJUbHTVuLvKkTPoO4XQA&_nc_zt=24&_nc_ht=scontent-gig4-2.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbb1rzkEEthRXAVlXjau5-4CpAzyoKEj-Gg76TqL5GwQ&oe=6B1F3E33',
+      alt: 'Retrato oficial de Lara Freitas, nutricionista — foto de perfil do Instagram @larafreitasnutricionista.',
+      objectPosition: '50% 30%',
+      caption: 'Lara Freitas · Nutricionista em Saúde da Mulher e Acne Adulta',
     },
   },
   brand: {
@@ -369,9 +369,9 @@ export const siteConfig: SiteConfig = {
   },
   hero: {
     identification: 'Marina Duarte • Nutricionista Clínica e Esportiva',
-    headline: 'Uma alimentação que faz sentido para a sua vida.',
+    headline: 'Acne adulta tem causa. E dá para tratar pela alimentação.',
     subheadline:
-      'Acompanhamento nutricional personalizado para cuidar da sua saúde, respeitando sua rotina e seus objetivos.',
+      'Acompanhamento on-line para mulheres que já tentaram de tudo para a pele e querem entender o que está por trás da acne — ciclo, estresse e inflamação — com um plano alimentar possível na rotina.',
     primaryCta: {
       label: 'Agendar minha consulta',
       href: '#pre-contato',
@@ -396,12 +396,12 @@ export const siteConfig: SiteConfig = {
       },
     },
     covers: {
-      desktopSrc: heroCoverDesktopImg,
+      desktopSrc: areaOrganizacaoImg,
       desktopAlt:
-        'Imagem ilustrativa de Marina Duarte em mesa de atendimento nutricional iluminada por luz natural.',
-      mobileSrc: heroCoverMobileImg,
+        'Ingredientes frescos em tigelas de cerâmica com ervas aromáticas e linho sobre mesa iluminada.',
+      mobileSrc: diferenciaisImg,
       mobileAlt:
-        'Retrato vertical ilustrativo de Marina Duarte em ambiente acolhedor de atendimento.',
+        'Refeição natural colorida servida em prato de cerâmica sobre pedra clara sob luz suave.',
     },
     framing: {
       desktopObjectPosition: '50% 45%',
@@ -418,7 +418,7 @@ export const siteConfig: SiteConfig = {
         {
           id: 'nutricao-clinica',
           number: '01',
-          title: 'Nutrição clínica',
+          title: 'Acne Adulta',
           shortDescription:
             'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
           details:
@@ -437,7 +437,7 @@ export const siteConfig: SiteConfig = {
         {
           id: 'nutricao-esportiva',
           number: '02',
-          title: 'Nutrição esportiva',
+          title: 'Saúde da Mulher e Ciclo Menstrual',
           shortDescription:
             'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
           details:
@@ -456,7 +456,7 @@ export const siteConfig: SiteConfig = {
         {
           id: 'organizacao-alimentar',
           number: '03',
-          title: 'Organização alimentar',
+          title: 'Desinflamar',
           shortDescription:
             'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
           details:
@@ -512,8 +512,8 @@ export const siteConfig: SiteConfig = {
       subtitle:
         'Cada decisão dentro da consulta prioriza viabilidade e respeito ao seu momento atual.',
       image: {
-        src: diferenciaisImg,
-        alt: 'Refeição natural colorida servida em prato de cerâmica sobre pedra clara sob luz suave.',
+        src: modalidadeOnlineImg,
+        alt: 'Mesa organizada com notebook e caderno para atendimento nutricional on-line.',
         objectPosition: '50% 50%',
       },
       items: [
@@ -690,13 +690,13 @@ export const siteConfig: SiteConfig = {
         'Qual é o melhor período para retorno?',
       ],
       objectives: [
-        'Nutrição clínica',
-        'Nutrição esportiva',
-        'Organização alimentar',
+        'Acne adulta',
+        'Saúde da mulher e ciclo menstrual',
+        'Desinflamar',
         'Outro objetivo',
       ],
       modalityOptions: [
-        'Atendimento presencial',
+        
         'Atendimento online',
         'Ainda estou avaliando',
       ],
