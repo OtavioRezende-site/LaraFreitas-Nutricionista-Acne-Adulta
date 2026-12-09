@@ -122,7 +122,7 @@ export function Planos({ selectedPlanId, onSelectPlan }: PlanosProps) {
                               }
                             >
                               <span className="sr-only">
-                                {isIncluded ? 'Incluído. ' : 'Não Incluído. '}
+                                {isIncluded ? 'Incluído. ' : 'Não incluído. '}
                               </span>
                               {feature.label}
                             </span>
