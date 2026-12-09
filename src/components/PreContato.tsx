@@ -107,7 +107,7 @@ export function PreContato({
                 <span className="text-sand">WhatsApp</span>{' '}
                 {contact.whatsapp.display}
               </p>
-              div>
+            </div>
           </Reveal>
 
           <Reveal delay={0.08} className="lg:col-span-7 bg-canvas text-ink p-7 sm:p-9 md:p-10 rounded-sm">
