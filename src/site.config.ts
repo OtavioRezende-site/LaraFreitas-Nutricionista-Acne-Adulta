@@ -383,14 +383,14 @@ export const siteConfig: SiteConfig = {
     videos: {
       enabled: true,
       concept:
-        'Vídeo realista de atendimento nutricional, escuta e planejamento alimentar em consultório.',
+        'Vídeo do hero desativado: as URLs diretas de vídeo do Pexels não carregaram na verificação (ERR_INVALID_RESPONSE, 09/12/2026); o hero usa a imagem de capa.',
       desktop: {
-        mp4Url: './assets/aistudio/V_deo_Tecnologia_Desktop_16_9_-_30s_5884b30e.mp4',
+        mp4Url: '',
         webmUrl: '',
         aspectRatio: '16:9',
       },
       mobile: {
-        mp4Url: './assets/aistudio/V_deo_Tecnologia_Mobile_9_16_-_30s_be8c06fd.mp4',
+        mp4Url: '',
         webmUrl: '',
         aspectRatio: '9:16',
       },
@@ -411,7 +411,7 @@ export const siteConfig: SiteConfig = {
   content: {
     areas: {
       eyebrow: 'Áreas de atuação',
-      title: 'Frentes de cuidado pensadas para diferentes momentos.',
+      title: 'Frentes de cuidado para a pele e o ciclo.',
       subtitle:
         'Selecione uma área para conhecer o foco das orientações e como o planejamento se adapta a cada demanda.',
       items: [
@@ -420,13 +420,13 @@ export const siteConfig: SiteConfig = {
           number: '01',
           title: 'Acne Adulta',
           shortDescription:
-            'Cuidado alimentar direcionado ao equilíbrio do organismo, exames e saúde cotidiana.',
+            'Para quem já testou cremes e tratamentos e a acne sempre volta: investigamos as causas internas e tratamos pela alimentação.',
           details:
-            'Avaliação cuidadosa de sintomas, histórico familiar, marcadores laboratoriais e hábitos diários para estruturar orientações alimentares compatíveis com a promoção da saúde e bem-estar geral.',
+            'Avaliação cuidadosa da história da acne, do ciclo menstrual, do estresse e da inflamação para estruturar orientações alimentares compatíveis com o tratamento das causas.',
           focusPoints: [
-            'Leitura integrada do contexto clínico e alimentar',
-            'Ajustes graduais respeitando tolerâncias individuais',
-            'Atenção à qualidade nutricional das refeições',
+            'Acne na fase adulta',
+            'Causas internas da acne',
+            'Ciclo menstrual e pele',
           ],
           image: {
             src: areaClinicaImg,
@@ -439,13 +439,13 @@ export const siteConfig: SiteConfig = {
           number: '02',
           title: 'Saúde da Mulher e Ciclo Menstrual',
           shortDescription:
-            'Estratégia de energia, hidratação e recuperação alinhada à sua modalidade e rotina de treinos.',
+            'A pele muda ao longo do ciclo. Entender o seu ciclo ajuda a prever as crises e a ajustar a alimentação em cada fase.',
           details:
-            'Organização da alimentação antes, durante e após as sessões de exercício para apoiar disposição, constância e recuperação física de praticantes recreativos ou regulares.',
+            'Organização da alimentação conforme as fases do ciclo, com atenção à TPM e aos sintomas que aparecem em cada fase.',
           focusPoints: [
-            'Distribuição energética de acordo com os horários de treino',
-            'Atenção à hidratação e recuperação entre sessões',
-            'Planejamento realista para dias de treino e descanso',
+            'Ciclo menstrual',
+            'TPM e pele',
+            'Exames e sintomas',
           ],
           image: {
             src: areaEsportivaImg,
@@ -458,13 +458,13 @@ export const siteConfig: SiteConfig = {
           number: '03',
           title: 'Desinflamar',
           shortDescription:
-            'Estrutura prática para compras, cardápio da semana e refeições fora de casa sem rigidez.',
+            'Uma alimentação anti-inflamatória, sem terrorismo nutricional: comida de verdade, na medida da sua rotina.',
           details:
-            'Construção de combinações simples, listas de equivalências e estratégias de preparo que tornam possível manter constância mesmo em semanas corridas ou viagens.',
+            'Construção de combinações simples e de um cardápio possível, com comida de verdade e sem listas de proibidos.',
           focusPoints: [
-            'Listas de substituições claras para variar sem complicação',
-            'Roteiro prático para compras e pré-preparo semanal',
-            'Flexibilidade para compromissos sociais e trabalho',
+            'Alimentação anti-inflamatória',
+            'Comida de verdade',
+            'Sem dietas restritivas',
           ],
           image: {
             src: areaOrganizacaoImg,
@@ -484,13 +484,13 @@ export const siteConfig: SiteConfig = {
           step: '01',
           title: 'Primeiro contato',
           description:
-            'Alinhamento inicial pelo pré-contato para entender seu objetivo, preferência de formato e disponibilidade de horário.',
+            'Alinhamento inicial pelo WhatsApp ou pelo pré-contato para entender seu objetivo, sua história com a acne e sua disponibilidade.',
         },
         {
           step: '02',
-          title: 'Consulta e compreensão da rotina',
+          title: 'Consulta on-line e compreensão da rotina',
           description:
-            'Conversa atenta sobre hábitos, horários de refeições, prática física, preferências e histórico clínico.',
+            'Conversa atenta sobre hábitos, ciclo menstrual, estresse, exames e o que você já tentou para a pele.',
         },
         {
           step: '03',
@@ -508,7 +508,7 @@ export const siteConfig: SiteConfig = {
     },
     differentials: {
       eyebrow: 'Diferenciais',
-      title: 'Cuidado próximo, sem fórmulas prontas.',
+      title: 'Cuidado com a causa, sem fórmulas prontas.',
       subtitle:
         'Cada decisão dentro da consulta prioriza viabilidade e respeito ao seu momento atual.',
       image: {
@@ -519,27 +519,27 @@ export const siteConfig: SiteConfig = {
       items: [
         {
           number: '01',
-          title: 'Planejamento que considera a rotina',
+          title: 'Investigação das causas',
           description:
-            'Horários de deslocamento, refeições em família, treinos e preferências reais guiam a estrutura do plano desde o primeiro rascunho.',
+            'Antes de qualquer plano, buscamos entender o que está por trás da acne: ciclo, estresse, inflamação e rotina.',
         },
         {
           number: '02',
-          title: 'Orientações claras e aplicáveis',
+          title: 'Sem terrorismo nutricional',
           description:
-            'Em vez de recomendações abstratas, você recebe exemplos concretos de combinações e trocas simples para o cotidiano.',
+            'Nada de listas de proibidos: você aprende a montar refeições anti-inflamatórias com comida de verdade.',
         },
         {
           number: '03',
-          title: 'Acompanhamento individualizado',
+          title: 'Acompanhamento próximo',
           description:
-            'Os encontros observam como você se adapta às mudanças propostas, ajustando o caminho no ritmo possível para você.',
+            'Os retornos observam como a sua pele responde ao plano, com ajustes no ritmo possível para você.',
         },
       ],
     },
     modalities: {
       eyebrow: 'Atendimento',
-      title: 'Presencial e online, adaptados ao seu dia.',
+      title: 'Atendimento on-line, de onde você estiver.',
       subtitle:
         'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
       items: [
