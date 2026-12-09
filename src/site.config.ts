@@ -8,6 +8,7 @@ import diferenciaisImg from './assets/images/sports_nutrition_flatlay_1796668999
 import modalidadePresencialImg from './assets/images/consultation_space_detail_1796668998855.jpg';
 import modalidadeOnlineImg from './assets/images/modalidade_online_editorial_1796674477885.jpg';
 import localizacaoAmbienteImg from './assets/images/localizacao_ambiente_ilustrativo_1796674478036.jpg';
+import retratoLaraFreitas from './assets/images/retrato-lara-freitas-site.jpg';
 
 export type SectionKey =
   | 'presentation'
@@ -318,23 +319,23 @@ export const siteConfig: SiteConfig = {
     shortName: 'Lara Freitas',
     title: 'Nutricionista em Saúde da Mulher e Acne Adulta',
     registration: '',
-    cityTag: 'São Paulo · Atendimento on-line',
+    cityTag: 'São Paulo · Atendimento online',
     bio: {
       eyebrow: 'Apresentação',
       heading: 'Conheça Lara Freitas',
-      lead: 'Um olhar para as causas da acne adulta — ciclo, estresse e inflamação — com uma alimentação possível na rotina.',
+      lead: 'Um olhar para as causas da acne adulta, ciclo, estresse e inflamação, com uma alimentação possível na rotina.',
       paragraphs: [
-        'Sou nutricionista em São Paulo e atendo on-line mulheres de todo o Brasil. Meu trabalho é ajudar quem convive com acne adulta a entender o que está por trás da pele — e não apenas tratar o sintoma.',
+        'Sou nutricionista em São Paulo e atendo online mulheres de todo o Brasil. Meu trabalho é ajudar quem convive com acne adulta a entender o que está por trás da pele, e não apenas tratar o sintoma.',
         'Falo muito sobre ciclo menstrual, estresse e inflamação porque é ali, nas causas internas, que a acne costuma começar. No Instagram, compartilho o que aprendo na prática, com leveza e sem terrorismo nutricional. Também criei o Clube Delas, uma comunidade no WhatsApp, e um canal no YouTube sobre as causas internas da acne.',
       ],
       pillars: [
         {
           label: 'Causa, não sintoma',
-          description: 'Investigação das causas internas da acne: ciclo menstrual, estresse e inflamação.',
+          description: 'Investigação das causas internas da acne, ciclo menstrual, estresse e inflamação.',
         },
         {
           label: 'Ciclo menstrual',
-          description: 'A pele muda ao longo do ciclo — entender o seu ciclo ajuda a prever as crises.',
+          description: 'A pele muda ao longo do ciclo, entender o seu ciclo ajuda a prever as crises.',
         },
         {
           label: 'Rotina real',
@@ -343,8 +344,8 @@ export const siteConfig: SiteConfig = {
       ],
     },
     portrait: {
-      src: 'https://scontent-gig4-2.cdninstagram.com/v/t51.2885-19/466803337_581234694392862_3903071827414701539_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=GIna0hsejH0-oRACAONV480lfyo2bkULAAAB1501500j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=es3WV1HTETUQ7kNvwEX_9ld&_nc_oc=AdpPPlJy1oao34rx7O69L29lWhbLgKpmpfxNN7NmJWaa2GOTlAShHom3_52mY8uRYAsDSJUbHTVuLvKkTPoO4XQA&_nc_zt=24&_nc_ht=scontent-gig4-2.cdninstagram.com&_nc_ss=7b7a8&_nc_ct=FQQ1Ciw8FQIVAgAAAA&oh=00_AQXbb1rzkEEthRXAVlXjau5-4CpAzyoKEj-Gg76TqL5GwQ&oe=6B1F3E33',
-      alt: 'Retrato oficial de Lara Freitas, nutricionista — foto de perfil do Instagram @larafreitasnutricionista.',
+      src: retratoLaraFreitas,
+      alt: 'Retrato oficial de Lara Freitas, nutricionista, foto de perfil do Instagram @larafreitasnutricionista.',
       objectPosition: '50% 30%',
       caption: 'Lara Freitas · Nutricionista em Saúde da Mulher e Acne Adulta',
     },
@@ -371,7 +372,7 @@ export const siteConfig: SiteConfig = {
     identification: 'Lara Freitas • Nutricionista em Saúde da Mulher e Acne Adulta',
     headline: 'Acne adulta tem causa. E dá para tratar pela alimentação.',
     subheadline:
-      'Acompanhamento on-line para mulheres que já tentaram de tudo para a pele e querem entender o que está por trás da acne — ciclo, estresse e inflamação — com um plano alimentar possível na rotina.',
+      'Acompanhamento online para mulheres que já tentaram de tudo para a pele e querem entender o que está por trás da acne, ciclo, estresse e inflamação, com um plano alimentar possível na rotina.',
     primaryCta: {
       label: 'Agendar minha consulta',
       href: '#pre-contato',
@@ -383,7 +384,7 @@ export const siteConfig: SiteConfig = {
     videos: {
       enabled: false,
       concept:
-        'Vídeo do hero desativado: as URLs diretas de vídeo do Pexels não carregaram na verificação (ERR_INVALID_RESPONSE, 09/12/2026); o hero usa a imagem de capa.',
+        'Vídeo do hero desativado, as URLs diretas de vídeo do Pexels não carregaram na verificação (ERR_INVALID_RESPONSE, 09/12/2026); o hero usa a imagem de capa.',
       desktop: {
         mp4Url: '',
         webmUrl: '',
@@ -420,7 +421,7 @@ export const siteConfig: SiteConfig = {
           number: '01',
           title: 'Acne Adulta',
           shortDescription:
-            'Para quem já testou cremes e tratamentos e a acne sempre volta: investigamos as causas internas e tratamos pela alimentação.',
+            'Para quem já testou cremes e tratamentos e a acne sempre volta, investigamos as causas internas e tratamos pela alimentação.',
           details:
             'Avaliação cuidadosa da história da acne, do ciclo menstrual, do estresse e da inflamação para estruturar orientações alimentares compatíveis com o tratamento das causas.',
           focusPoints: [
@@ -458,11 +459,11 @@ export const siteConfig: SiteConfig = {
           number: '03',
           title: 'Desinflamar',
           shortDescription:
-            'Uma alimentação anti-inflamatória, sem terrorismo nutricional: comida de verdade, na medida da sua rotina.',
+            'Uma alimentação anti inflamatória, sem terrorismo nutricional, comida de verdade, na medida da sua rotina.',
           details:
             'Construção de combinações simples e de um cardápio possível, com comida de verdade e sem listas de proibidos.',
           focusPoints: [
-            'Alimentação anti-inflamatória',
+            'Alimentação anti inflamatória',
             'Comida de verdade',
             'Sem dietas restritivas',
           ],
@@ -484,11 +485,11 @@ export const siteConfig: SiteConfig = {
           step: '01',
           title: 'Primeiro contato',
           description:
-            'Alinhamento inicial pelo WhatsApp ou pelo pré-contato para entender seu objetivo, sua história com a acne e sua disponibilidade.',
+            'Alinhamento inicial pelo WhatsApp ou pelo Pré contato para entender seu objetivo, sua história com a acne e sua disponibilidade.',
         },
         {
           step: '02',
-          title: 'Consulta on-line e compreensão da rotina',
+          title: 'Consulta online e compreensão da rotina',
           description:
             'Conversa atenta sobre hábitos, ciclo menstrual, estresse, exames e o que você já tentou para a pele.',
         },
@@ -513,7 +514,7 @@ export const siteConfig: SiteConfig = {
         'Cada decisão dentro da consulta prioriza viabilidade e respeito ao seu momento atual.',
       image: {
         src: modalidadeOnlineImg,
-        alt: 'Mesa organizada com notebook e caderno para atendimento nutricional on-line.',
+        alt: 'Mesa organizada com notebook e caderno para atendimento nutricional online.',
         objectPosition: '50% 50%',
       },
       items: [
@@ -521,13 +522,13 @@ export const siteConfig: SiteConfig = {
           number: '01',
           title: 'Investigação das causas',
           description:
-            'Antes de qualquer plano, buscamos entender o que está por trás da acne: ciclo, estresse, inflamação e rotina.',
+            'Antes de qualquer plano, buscamos entender o que está por trás da acne, ciclo, estresse, inflamação e rotina.',
         },
         {
           number: '02',
           title: 'Sem terrorismo nutricional',
           description:
-            'Nada de listas de proibidos: você aprende a montar refeições anti-inflamatórias com comida de verdade.',
+            'Nada de listas de proibidos, você aprende a montar refeições anti inflamatórias com comida de verdade.',
         },
         {
           number: '03',
@@ -539,9 +540,9 @@ export const siteConfig: SiteConfig = {
     },
     modalities: {
       eyebrow: 'Atendimento',
-      title: 'Atendimento on-line, de onde você estiver.',
+      title: 'Atendimento online, de onde você estiver.',
       subtitle:
-        'Consulta por videochamada, com a mesma escuta e o mesmo cuidado — para mulheres de todo o Brasil.',
+        'Consulta por videochamada, com a mesma escuta e o mesmo cuidado, para mulheres de todo o Brasil.',
       items: [
         {
           id: 'presencial',
@@ -561,10 +562,10 @@ export const siteConfig: SiteConfig = {
           id: 'online',
           enabled: true,
           label: 'Videochamada de onde estiver',
-          title: 'Atendimento on-line',
+          title: 'Atendimento online',
           description:
             'Encontro por vídeo com escuta atenta à sua história, ao ciclo e à rotina, ideal para quem busca praticidade sem abrir mão de um plano individualizado.',
-          ctaLabel: 'Tenho interesse no on-line',
+          ctaLabel: 'Tenho interesse no online',
           image: {
             src: modalidadeOnlineImg,
             alt: 'Imagem ilustrativa de mesa organizada com notebook e caderno para atendimento nutricional online.',
@@ -577,9 +578,9 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Planos de acompanhamento',
       title: 'Três formatos para o seu momento de cuidado.',
       subtitle:
-        'Compare o que está incluído em cada etapa — do planejamento inicial ao suporte continuado.',
+        'Compare o que está incluído em cada etapa, do planejamento inicial ao suporte continuado.',
       illustrativeNote:
-        'Os formatos abaixo são ilustrativos e serão confirmados com a nutricionista. Valores e formas de pagamento são apresentados durante o primeiro contato no WhatsApp — nenhum preço foi definido para esta prévia.',
+        'Os formatos abaixo são ilustrativos e serão confirmados com a nutricionista. Valores e formas de pagamento são apresentados durante o primeiro contato no WhatsApp, nenhum preço foi definido para esta prévia.',
       featureCatalog: [
         {
           id: 'avaliacao-completa',
@@ -617,7 +618,7 @@ export const siteConfig: SiteConfig = {
       items: [
         {
           id: 'acompanhamento-inicial',
-          name: 'Consulta Avulsa On-line',
+          name: 'Consulta Avulsa Online',
           purpose: 'Ponto de partida',
           price: 'Sob consulta',
           priceNote: 'Valores apresentados no primeiro contato',
@@ -680,7 +681,7 @@ export const siteConfig: SiteConfig = {
       items: [],
     },
     preContact: {
-      eyebrow: 'Pré-contato',
+      eyebrow: 'Pré contato',
       title: 'Prepare seu pedido de agendamento em três passos.',
       subtitle:
         'Responda às três perguntas rápidas para organizar sua mensagem antes de conversar.',
@@ -697,7 +698,7 @@ export const siteConfig: SiteConfig = {
       ],
       modalityOptions: [
         
-        'Atendimento on-line',
+        'Atendimento online',
         'Ainda estou avaliando',
       ],
       periodOptions: ['Manhã', 'Tarde', 'Início da noite'],
@@ -714,7 +715,7 @@ export const siteConfig: SiteConfig = {
         nameLabel: 'Seu nome (opcional)',
         namePlaceholder: 'Como gostaria de ser chamado(a)',
         notesLabel: 'Algo breve que queira acrescentar (opcional)',
-        notesPlaceholder: 'Ex.: o que você já tentou para a pele e o que gostaria de mudar.',
+        notesPlaceholder: 'Por exemplo, o que você já tentou para a pele e o que gostaria de mudar.',
         planPrefix: 'Modalidade consultada',
       },
     },
@@ -722,12 +723,12 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Dúvidas frequentes',
       title: 'Perguntas sobre o atendimento.',
       subtitle:
-        'Esclarecimentos diretos sobre a consulta on-line, a acne adulta e o acompanhamento.',
+        'Esclarecimentos diretos sobre a consulta online, a acne adulta e o acompanhamento.',
       items: [
         {
-          question: 'A consulta é on-line?',
+          question: 'A consulta é online?',
           answer:
-            'Sim. O atendimento é 100% on-line, por videochamada — você pode estar em qualquer lugar do Brasil.',
+            'Sim. O atendimento é 100% online, por videochamada, você pode estar em qualquer lugar do Brasil.',
         },
         {
           question: 'Você atende só quem tem acne?',
@@ -737,12 +738,12 @@ export const siteConfig: SiteConfig = {
         {
           question: 'Preciso de exames para começar?',
           answer:
-            'Não é obrigatório. Se você já tiver exames recentes, traga para a consulta — eles ajudam a entender as causas. Se não tiver, começamos pela sua história e rotina.',
+            'Não é obrigatório. Se você já tiver exames recentes, traga para a consulta, eles ajudam a entender as causas. Se não tiver, começamos pela sua história e rotina.',
         },
         {
           question: 'O plano é uma dieta restritiva?',
           answer:
-            'Não. O trabalho é construir uma alimentação anti-inflamatória e possível na sua rotina, sem terrorismo nutricional.',
+            'Não. O trabalho é construir uma alimentação anti inflamatória e possível na sua rotina, sem terrorismo nutricional.',
         },
       ],
     },
@@ -771,7 +772,7 @@ export const siteConfig: SiteConfig = {
       address: '',
       mailto: '',
     },
-    hours: 'Atendimento on-line · horários a combinar pelo WhatsApp',
+    hours: 'Online, horários a combinar pelo WhatsApp',
   },
   location: {
     eyebrow: 'Localização',
@@ -779,7 +780,7 @@ export const siteConfig: SiteConfig = {
     subtitle:
       'Estrutura preparada para exibir endereço completo, fotografia do local, mapa interativo e links de rota quando configurados.',
     addressConfirmed: false,
-    demoTitle: 'Localização demonstrativa — endereço configurável',
+    demoTitle: 'Localização demonstrativa, endereço configurável',
     demoSubtitle:
       'No ambiente demonstrativo, nenhum endereço real é atribuído. Ao personalizar este modelo, insira aqui o endereço confirmado do consultório para ativar o mapa e as rotas.',
     demoMapLabel:

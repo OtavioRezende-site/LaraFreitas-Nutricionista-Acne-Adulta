@@ -89,7 +89,7 @@ export function Planos({ selectedPlanId, onSelectPlan }: PlanosProps) {
                       </p>
                     </div>
 
-                    <ul className="space-y-3 mb-8" aria-label={`Benefícios — ${plan.name}`}>
+                    <ul className="space-y-3 mb-8" aria-label={`Benefícios de ${plan.name}`}>
                       {plans.featureCatalog.map((feature) => {
                         const isIncluded = includedSet.has(feature.id);
 
@@ -122,7 +122,7 @@ export function Planos({ selectedPlanId, onSelectPlan }: PlanosProps) {
                               }
                             >
                               <span className="sr-only">
-                                {isIncluded ? 'Incluído: ' : 'Não incluído: '}
+                                {isIncluded ? 'Incluído. ' : 'Não Incluído. '}
                               </span>
                               {feature.label}
                             </span>

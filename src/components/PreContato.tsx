@@ -47,12 +47,12 @@ export function PreContato({
 
   const organizedMessage = [
     `Olá, ${siteConfig.professional.shortName}! Gostaria de consultar disponibilidade para agendamento.`,
-    name.trim() ? `Nome: ${name.trim()}` : '',
-    objective ? `Objetivo do contato: ${objective}` : '',
-    modality ? `Preferência de atendimento: ${modality}` : '',
-    period ? `Melhor período para contato: ${period}` : '',
-    planInterest ? `${preContact.labels.planPrefix}: ${planInterest}` : '',
-    notes.trim() ? `Observações: ${notes.trim()}` : '',
+    name.trim() ? `Nome ${name.trim()}` : '',
+    objective ? `Objetivo do contato ${objective}` : '',
+    modality ? `Preferência de atendimento ${modality}` : '',
+    period ? `Melhor período para contato ${period}` : '',
+    planInterest ? `${preContact.labels.planPrefix} ${planInterest}` : '',
+    notes.trim() ? `Observações ${notes.trim()}` : '',
   ]
     .filter(Boolean)
     .join('\n');
@@ -100,23 +100,14 @@ export function PreContato({
 
             <div className="pt-7 border-t border-canvas/15 space-y-3 text-sm text-sage/82">
               <p>
-                <span className="text-sand">Atendimento:</span>{' '}
+                <span className="text-sand">Atendimento</span>{' '}
                 {contact.hours}
               </p>
               <p>
-                <span className="text-sand">WhatsApp:</span>{' '}
+                <span className="text-sand">WhatsApp</span>{' '}
                 {contact.whatsapp.display}
               </p>
-              <p>
-                <span className="text-sand">E-mail:</span>{' '}
-                <a
-                  href={contact.email.mailto}
-                  className="underline decoration-sand/50 underline-offset-4 hover:text-canvas transition-colors"
-                >
-                  {contact.email.address}
-                </a>
-              </p>
-            </div>
+              div>
           </Reveal>
 
           <Reveal delay={0.08} className="lg:col-span-7 bg-canvas text-ink p-7 sm:p-9 md:p-10 rounded-sm">
@@ -127,7 +118,7 @@ export function PreContato({
                 </span>
                 {planInterest && (
                   <span className="text-ink/70 truncate max-w-[240px]">
-                    {preContact.labels.planPrefix}: {planInterest}
+                    {preContact.labels.planPrefix} {planInterest}
                   </span>
                 )}
               </div>
