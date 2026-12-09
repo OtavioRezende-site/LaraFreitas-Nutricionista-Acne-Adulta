@@ -1,6 +1,6 @@
-import heroCoverDesktopImg from './assets/images/hero_cover_desktop_1796673682403.jpg';
-import heroCoverMobileImg from './assets/images/hero_cover_mobile_clean_1796673695975.jpg';
-import portraitMarinaImg from './assets/images/portrait_marina_duarte_1796668998562.jpg';
+
+
+
 import areaClinicaImg from './assets/images/area_nutricao_clinica_1796674476866.jpg';
 import areaEsportivaImg from './assets/images/area_nutricao_esportiva_1796674476977.jpg';
 import areaOrganizacaoImg from './assets/images/hero_nutrition_editorial_1796668997777.jpg';
@@ -314,15 +314,15 @@ export function buildWhatsAppUrl(rawNumber: string, message?: string): string {
 
 export const siteConfig: SiteConfig = {
   professional: {
-    name: 'Marina Duarte',
-    shortName: 'Marina Duarte',
-    title: 'Nutricionista Clínica e Esportiva',
+    name: 'Lara Freitas',
+    shortName: 'Lara Freitas',
+    title: 'Nutricionista em Saúde da Mulher e Acne Adulta',
     registration: '',
-    cityTag: 'Atendimento Presencial e Online',
+    cityTag: 'São Paulo · Atendimento on-line',
     bio: {
       eyebrow: 'Apresentação',
-      heading: 'Conheça Marina Duarte',
-      lead: 'Um olhar técnico e acolhedor para que a alimentação dialogue com a sua vida real.',
+      heading: 'Conheça Lara Freitas',
+      lead: 'Um olhar para as causas da acne adulta — ciclo, estresse e inflamação — com uma alimentação possível na rotina.',
       paragraphs: [
         'Sou nutricionista em São Paulo e atendo on-line mulheres de todo o Brasil. Meu trabalho é ajudar quem convive com acne adulta a entender o que está por trás da pele — e não apenas tratar o sintoma.',
         'Falo muito sobre ciclo menstrual, estresse e inflamação porque é ali, nas causas internas, que a acne costuma começar. No Instagram, compartilho o que aprendo na prática, com leveza e sem terrorismo nutricional. Também criei o Clube Delas, uma comunidade no WhatsApp, e um canal no YouTube sobre as causas internas da acne.',
@@ -351,9 +351,9 @@ export const siteConfig: SiteConfig = {
   },
   brand: {
     logo: {
-      wordmark: 'Marina Duarte',
-      monogram: 'MD',
-      descriptor: 'Nutricionista Clínica e Esportiva',
+      wordmark: 'Lara Freitas',
+      monogram: 'LF',
+      descriptor: 'Nutricionista em Saúde da Mulher e Acne Adulta',
     },
     colors: {
       warmWhite: '#F7F5EF',
@@ -368,7 +368,7 @@ export const siteConfig: SiteConfig = {
     },
   },
   hero: {
-    identification: 'Marina Duarte • Nutricionista Clínica e Esportiva',
+    identification: 'Lara Freitas • Nutricionista em Saúde da Mulher e Acne Adulta',
     headline: 'Acne adulta tem causa. E dá para tratar pela alimentação.',
     subheadline:
       'Acompanhamento on-line para mulheres que já tentaram de tudo para a pele e querem entender o que está por trás da acne — ciclo, estresse e inflamação — com um plano alimentar possível na rotina.',
@@ -381,7 +381,7 @@ export const siteConfig: SiteConfig = {
       href: '#etapas',
     },
     videos: {
-      enabled: true,
+      enabled: false,
       concept:
         'Vídeo do hero desativado: as URLs diretas de vídeo do Pexels não carregaram na verificação (ERR_INVALID_RESPONSE, 09/12/2026); o hero usa a imagem de capa.',
       desktop: {
@@ -541,11 +541,11 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Atendimento',
       title: 'Atendimento on-line, de onde você estiver.',
       subtitle:
-        'Duas formas de atendimento configuráveis para acompanhar a sua preferência de deslocamento e agenda.',
+        'Consulta por videochamada, com a mesma escuta e o mesmo cuidado — para mulheres de todo o Brasil.',
       items: [
         {
           id: 'presencial',
-          enabled: true,
+          enabled: false,
           label: 'Encontro em consultório',
           title: 'Atendimento presencial',
           description:
@@ -561,10 +561,10 @@ export const siteConfig: SiteConfig = {
           id: 'online',
           enabled: true,
           label: 'Videochamada de onde estiver',
-          title: 'Atendimento online',
+          title: 'Atendimento on-line',
           description:
-            'Encontro por vídeo com a mesma escuta clínica e atenção à rotina, ideal para quem busca praticidade sem abrir mão de um plano individualizado.',
-          ctaLabel: 'Tenho interesse no online',
+            'Encontro por vídeo com escuta atenta à sua história, ao ciclo e à rotina, ideal para quem busca praticidade sem abrir mão de um plano individualizado.',
+          ctaLabel: 'Tenho interesse no on-line',
           image: {
             src: modalidadeOnlineImg,
             alt: 'Imagem ilustrativa de mesa organizada com notebook e caderno para atendimento nutricional online.',
@@ -579,11 +579,11 @@ export const siteConfig: SiteConfig = {
       subtitle:
         'Compare o que está incluído em cada etapa — do planejamento inicial ao suporte continuado.',
       illustrativeNote:
-        'Valores, nomenclaturas e benefícios exibidos em caráter ilustrativo para demonstração, totalmente configuráveis conforme cada atendimento.',
+        'Os formatos abaixo são ilustrativos e serão confirmados com a nutricionista. Valores e formas de pagamento são apresentados durante o primeiro contato no WhatsApp — nenhum preço foi definido para esta prévia.',
       featureCatalog: [
         {
           id: 'avaliacao-completa',
-          label: 'Consulta detalhada de rotina, saúde e objetivos',
+          label: 'Consulta detalhada de rotina, ciclo, pele e objetivos',
         },
         {
           id: 'plano-individualizado',
@@ -607,38 +607,38 @@ export const siteConfig: SiteConfig = {
         },
         {
           id: 'estrategia-treinos',
-          label: 'Estratégia nutricional periódica alinhada aos treinos',
+          label: 'Ajustes do plano conforme as fases do ciclo',
         },
         {
           id: 'readequacoes-ciclo',
-          label: 'Readequações contínuas ao longo de todo o ciclo',
+          label: 'Acompanhamento contínuo da pele e da rotina',
         },
       ],
       items: [
         {
           id: 'acompanhamento-inicial',
-          name: 'Acompanhamento Inicial',
+          name: 'Consulta Avulsa On-line',
           purpose: 'Ponto de partida',
-          price: 'R$ 290',
-          priceNote: 'Valor ilustrativo · consulta única',
+          price: 'Sob consulta',
+          priceNote: 'Valores apresentados no primeiro contato',
           description:
-            'Indicado para mapear sua rotina atual, estruturar as primeiras escolhas e sair com um planejamento claro e aplicável.',
+            'Ponto de partida para entender as causas da sua acne e sair com um plano alimentar claro e aplicável.',
           includedFeatureIds: [
             'avaliacao-completa',
             'plano-individualizado',
             'guia-organizacao',
             'material-digital',
           ],
-          ctaLabel: 'Escolher plano Inicial',
+          ctaLabel: 'Quero a consulta avulsa',
         },
         {
           id: 'acompanhamento-intermediario',
-          name: 'Acompanhamento Intermediário',
+          name: 'Acompanhamento 12 Semanas',
           purpose: 'Consolidação prática',
-          price: 'R$ 690',
-          priceNote: 'Valor ilustrativo · ciclo bimestral',
+          price: 'Sob consulta',
+          priceNote: 'Valores apresentados no primeiro contato',
           description:
-            'Pensado para acompanhar sua adaptação ao plano inicial, revisar dificuldades do cotidiano e calibrar estratégias.',
+            'Para acompanhar a sua pele ao longo de três ciclos, revisar as dificuldades da rotina e calibrar o plano.',
           includedFeatureIds: [
             'avaliacao-completa',
             'plano-individualizado',
@@ -647,16 +647,16 @@ export const siteConfig: SiteConfig = {
             'retorno-ajustes',
             'canal-duvidas',
           ],
-          ctaLabel: 'Escolher plano Intermediário',
+          ctaLabel: 'Quero o acompanhamento de 12 semanas',
         },
         {
           id: 'acompanhamento-avancado',
-          name: 'Acompanhamento Avançado',
+          name: 'Acompanhamento Contínuo',
           purpose: 'Suporte completo em ciclos',
-          price: 'R$ 1.190',
-          priceNote: 'Valor ilustrativo · ciclo trimestral',
+          price: 'Sob consulta',
+          priceNote: 'Valores apresentados no primeiro contato',
           description:
-            'Voltado a quem busca evolução contínua, ajustes recorrentes de rotina ou treinos e suporte próximo em todas as fases.',
+            'Para quem busca cuidado de longo prazo, com ajustes recorrentes e suporte próximo em todas as fases.',
           highlight: true,
           includedFeatureIds: [
             'avaliacao-completa',
@@ -668,7 +668,7 @@ export const siteConfig: SiteConfig = {
             'estrategia-treinos',
             'readequacoes-ciclo',
           ],
-          ctaLabel: 'Escolher plano Avançado',
+          ctaLabel: 'Quero o acompanhamento contínuo',
         },
       ],
     },
@@ -697,12 +697,12 @@ export const siteConfig: SiteConfig = {
       ],
       modalityOptions: [
         
-        'Atendimento online',
+        'Atendimento on-line',
         'Ainda estou avaliando',
       ],
       periodOptions: ['Manhã', 'Tarde', 'Início da noite'],
       demoNotice:
-        'Modo demonstrativo ativo: a mensagem abaixo é uma prévia ilustrativa e nenhuma informação é enviada.',
+        'Seus dados são usados apenas para organizar a sua mensagem no WhatsApp. Nenhuma informação é enviada sem a sua confirmação.',
       labels: {
         back: 'Voltar',
         next: 'Avançar',
@@ -714,7 +714,7 @@ export const siteConfig: SiteConfig = {
         nameLabel: 'Seu nome (opcional)',
         namePlaceholder: 'Como gostaria de ser chamado(a)',
         notesLabel: 'Algo breve que queira acrescentar (opcional)',
-        notesPlaceholder: 'Ex.: preferência por determinado dia da semana.',
+        notesPlaceholder: 'Ex.: o que você já tentou para a pele e o que gostaria de mudar.',
         planPrefix: 'Modalidade consultada',
       },
     },
@@ -722,56 +722,56 @@ export const siteConfig: SiteConfig = {
       eyebrow: 'Dúvidas frequentes',
       title: 'Perguntas sobre o atendimento.',
       subtitle:
-        'Esclarecimentos diretos sobre o funcionamento da consulta, o formato online e a organização inicial.',
+        'Esclarecimentos diretos sobre a consulta on-line, a acne adulta e o acompanhamento.',
       items: [
         {
-          question: 'Como funciona a primeira consulta?',
+          question: 'A consulta é on-line?',
           answer:
-            'O encontro começa com uma conversa detalhada sobre sua rotina, preferências alimentares, horários, histórico de saúde e prática de exercícios. A partir dessa escuta, construímos juntos um planejamento compatível com a sua realidade.',
+            'Sim. O atendimento é 100% on-line, por videochamada — você pode estar em qualquer lugar do Brasil.',
         },
         {
-          question: 'Como acontece o atendimento online?',
+          question: 'Você atende só quem tem acne?',
           answer:
-            'A consulta é realizada por videochamada em horário reservado, com o mesmo tempo de escuta e cuidado do atendimento presencial. Todo o material de orientação é compartilhado em formato digital de fácil leitura.',
+            'A acne adulta é o meu foco, junto com saúde da mulher e ciclo menstrual. Se a sua queixa é outra, me chame no WhatsApp e vemos se faz sentido.',
         },
         {
-          question: 'Preciso seguir um cardápio fechado todos os dias?',
+          question: 'Preciso de exames para começar?',
           answer:
-            'Não. A proposta prioriza combinações flexíveis e listas de substituições claras, para que você saiba adaptar refeições em dias atípicos, compromissos fora de casa ou variações de rotina.',
+            'Não é obrigatório. Se você já tiver exames recentes, traga para a consulta — eles ajudam a entender as causas. Se não tiver, começamos pela sua história e rotina.',
         },
         {
-          question: 'Como solicito o agendamento de um horário?',
+          question: 'O plano é uma dieta restritiva?',
           answer:
-            'Você pode usar o fluxo de pré-contato nesta página para organizar seu objetivo, preferência de modalidade e melhor período, facilitando a confirmação dos horários disponíveis.',
+            'Não. O trabalho é construir uma alimentação anti-inflamatória e possível na sua rotina, sem terrorismo nutricional.',
         },
       ],
     },
     finalCta: {
       eyebrow: 'Próximo passo',
-      title: 'Quer conversar sobre o seu momento e conhecer o acompanhamento?',
+      title: 'Quer entender o que está por trás da sua acne?',
       subtitle:
-        'Organize seu contato inicial de forma simples para alinhar modalidade e disponibilidade de agenda.',
+        'Organize seu contato inicial de forma simples e me conte a sua história no WhatsApp.',
       ctaLabel: 'Agendar minha consulta',
       href: '#pre-contato',
     },
   },
   contact: {
     whatsapp: {
-      number: '',
-      display: 'WhatsApp configurável para atendimento',
+      number: '5524992320938',
+      display: '(24) 99232-0938',
       defaultMessage:
-        'Olá, gostaria de consultar informações sobre agendamento nutricional.',
+        'Olá, Lara! Vi seu trabalho no Instagram e gostaria de saber mais sobre o acompanhamento para acne adulta.',
       baseUrl: '',
     },
     instagram: {
-      handle: 'Perfil configurável no Instagram',
-      url: '',
+      handle: '@larafreitasnutricionista',
+      url: 'https://www.instagram.com/larafreitasnutricionista/',
     },
     email: {
-      address: 'contato@exemplo-demonstrativo.br',
-      mailto: 'mailto:contato@exemplo-demonstrativo.br',
+      address: '',
+      mailto: '',
     },
-    hours: 'Horários de atendimento configuráveis',
+    hours: 'Atendimento on-line · horários a combinar pelo WhatsApp',
   },
   location: {
     eyebrow: 'Localização',
@@ -818,15 +818,15 @@ export const siteConfig: SiteConfig = {
     ],
   },
   settings: {
-    demoMode: true,
-    demoNotice: 'Projeto demonstrativo. Profissional e conteúdo ilustrativos.',
+    demoMode: false,
+    demoNotice: ' ',
     demoActionNotices: {
       whatsapp:
-        'Modo demonstrativo: nenhum número real foi vinculado. Quando configurado, este botão abrirá o WhatsApp com a mensagem contextual.',
+        '',
       instagram:
-        'Modo demonstrativo: nenhum perfil real foi vinculado. Quando configurado, este botão abrirá o Instagram da profissional.',
+        '',
       maps:
-        'Modo demonstrativo: nenhum endereço real foi configurado. Ao informar o endereço do consultório, Google Maps e Waze apontarão para a rota confirmada.',
+        'Nenhum endereço foi confirmado para esta prévia; as rotas serão ativadas após a confirmação do endereço.',
     },
     headerCtaLabel: 'Agendar consulta',
     navigation: [
@@ -845,7 +845,7 @@ export const siteConfig: SiteConfig = {
       testimonials: false,
       preContact: true,
       faq: true,
-      location: true,
+      location: false,
       finalCta: true,
     },
   },
